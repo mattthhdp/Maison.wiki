@@ -5,9 +5,9 @@ Ubuntu Docker
  - Portainer
  - Unify Controller
  - Deluge
-  * Couchpotato
-  * SickRage
-  * Emby
+    - Couchpotato
+    - SickRage
+    - Emby
 
 Win2k12 Server
  - Data
