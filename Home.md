@@ -1,6 +1,6 @@
-Welcome to the Maison wiki!
+Welcome to the Jaune Maison wiki!
 
-Ubuntu Docker
+# # Ubuntu Docker
  - Home Assistant
  - Portainer
  - Unify Controller
@@ -9,8 +9,8 @@ Ubuntu Docker
     - SickRage
     - Emby
 
-Win2k12 Server
+# # Win2k12 Server
  - Data
 
-PfSense
-vCenter Server
+# # PfSense
+# # vCenter Server
