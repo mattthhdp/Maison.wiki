@@ -1,17 +1,31 @@
 Welcome to the Jaune Maison wiki!
 
 ### vCenter Server
-Ubuntu Docker
+Ubuntu Docker (Fichier  [docker-compose](https://github.com/mattthhdp/Maison/blob/master/Docker/docker-compose.yaml)**.YAML**
+--docker-compose up -d --build <service_name>--
  - Portainer
-    - Home Assistant
-    - Deluge
-    - Couchpotato
-    - SickRage
-    - Emby
-    - Unify Controller
+    - [Home Assistant]
+    - [Deluge]
+    - [CouchPotato//Radarr]
+    - [SickRage]
+    - [Emby]
+    - [Unifi Controller]
+    - [Organizr]
 
 
 Win2k12 Server
  - Data
 
 PfSense
+
+
+  - Deluge        - pour les torrents++mettre le nom de fichier dans le data de download
+  - SickRage  - Pour les Series
+  - Organizr - 1 place pour les controlez tous !!
+  - Ombi ?  - Requete de films/series/musique
+  - CouchPotato/Radarr ? - Pour les Films
+  - unifi   ++ changer ladresse ip
+  - Home-Assistant - Automation
+
+***
+
