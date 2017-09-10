@@ -5,7 +5,7 @@ Ubuntu Docker (Fichier  [docker-compose](https://github.com/mattthhdp/Maison/blo
 --docker-compose up -d --build <service_name>--
  - Portainer
     - [Home Assistant]
-    - [Deluge]
+    - [Deluge](https://github.com/mattthhdp/Maison/wiki/Deluge)
     - [CouchPotato//Radarr]
     - [SickRage]
     - [Emby]
