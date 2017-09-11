@@ -1,4 +1,4 @@
-Une fois le docker installer,
+Une fois le docker installé,
 ont donner access au user du reseau
    - edit `core.conf` changer `allow_remote` de`false` à `true`.
 
