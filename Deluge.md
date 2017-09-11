@@ -8,4 +8,9 @@ Le `auth` doit contenir `<username>:<password>:<level>`.  (Case sensitive)
 sinon on echo dans le fichier 
    - `echo "Moi:MyC0mpL3xPass:10" >> ../config/deluge/auth`
 
-Finalement dans le gui/interface web, dans les preference de Download, il fait mettre `/data` dans le Download to:
+Finalement dans le gui/interface web, dans les preference de Download, il fait mettre `/data/$Location` dans le Download to:
+
+### Deluge Config de docker-compose###
+    volumes:
+      - /home/jaune/docker/deluge/config:/config
+      - **/home/jaune/docker/deluge/download**:/data 
