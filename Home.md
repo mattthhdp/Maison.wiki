@@ -9,7 +9,7 @@ Docker va rouler les containers suivant:
 - Portainer
 - [Home Assistant]
 - [CouchPotato//Radarr]
-- [SickRage]
+- [SickRage](https://github.com/mattthhdp/Maison/wiki/SickRage)
 - [Emby]
 - [Unifi Controller]
 - [Organizr]
