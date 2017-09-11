@@ -10,7 +10,9 @@ sinon on echo dans le fichier
 
 Finalement dans le gui/interface web, dans les preference de Download, il fait mettre `/data/$Location` dans le Download to:
 
-### Deluge Config de docker-compose###
+###Deluge Config de docker-compose###
+
     volumes:
+
       - /home/jaune/docker/deluge/config:/config
       - **/home/jaune/docker/deluge/download**:/data 
