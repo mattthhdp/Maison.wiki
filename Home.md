@@ -3,8 +3,8 @@ Welcome to the Jaune Maison wiki!
 ### vCenter Server
 1. [Ubuntu Docker](https://github.com/mattthhdp/Maison/wiki/Ubuntu-Docker) 
 2. (Fichier  [docker-compose](https://github.com/mattthhdp/Maison/blob/master/Docker/docker-compose.yaml)**.YAML**
-Docker va rouler les containers suivant:
 
+Docker va rouler les containers suivant:
 - [Deluge](https://github.com/mattthhdp/Maison/wiki/Deluge)
 - Portainer
 - [Home Assistant]
