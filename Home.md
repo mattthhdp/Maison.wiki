@@ -13,6 +13,7 @@ Docker va rouler les containers suivant:
 - [Emby]
 - [Unifi Controller]
 - [Organizr]
+- Nginx pour reverse Proxy ?
 
 docker-compose up -d --build <service_name>
 Win2k12 Server
