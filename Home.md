@@ -6,7 +6,7 @@ Welcome to the Jaune Maison wiki!
 
 Docker va rouler les containers suivant:
 - [Deluge](https://github.com/mattthhdp/Maison/wiki/Deluge)
-- Portainer
+- [Portainer](https://github.com/mattthhdp/Maison/wiki/Portainer)
 - [Home Assistant]
 - [CouchPotato//Radarr]
 - [SickRage](https://github.com/mattthhdp/Maison/wiki/SickRage)
