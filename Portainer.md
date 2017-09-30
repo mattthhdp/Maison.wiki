@@ -1,0 +1,1 @@
+Une fois le docker installer.... ont se connecte sur la container  (:9000) ... c'est tout XD
