@@ -53,6 +53,6 @@ et finalement ont auto-mount le partage
 * `sudo nano /etc/fstab`
 * `//192.168.1.8/TV   /home/jaune/DATA auto   username=server,password=pass,uid=1000,iocharset=utf8  0   0` 
 
-
+_erreur avec la commande fstab, la commande fonctionne mais le serveur (quand redemarrage il y aura) demandera si activer le mode maintenance, a verifier/regler_
 
 
