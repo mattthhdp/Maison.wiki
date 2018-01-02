@@ -5,6 +5,8 @@ Welcome to the Jaune Maison wiki!
 2. (Fichier  [docker-compose](https://github.com/mattthhdp/Maison/blob/master/Docker/docker-compose.yaml)**.YAML**
 
 Docker va rouler les containers suivant:
+ne pas oublier les modifications de chacun.
+
 - [Deluge](https://github.com/mattthhdp/Maison/wiki/Deluge) --Download de torrent
 - [Portainer](https://github.com/mattthhdp/Maison/wiki/Portainer)
 - [Home Assistant]
