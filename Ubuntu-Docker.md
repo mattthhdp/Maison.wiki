@@ -14,7 +14,8 @@ Mettre **address ip Static**:
 Nouveau Ubuntu/Debian (fichier .yaml surveiller espacement)
 * `sudo nano /etc/netplan/01-netcfg.yaml`
 
-  ```network:
+  ```
+network:
     version: 2
     renderer: networkd
     ethernets:
@@ -28,6 +29,7 @@ Nouveau Ubuntu/Debian (fichier .yaml surveiller espacement)
 ```
 ```
  sudo netplan --debug generate
+
  sudo netplan apply
 ```
 
