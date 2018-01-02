@@ -12,7 +12,7 @@ ne pas oublier les modifications de chacun.
 - [Home Assistant]
 - [CouchPotato//Radarr]
 - [SickRage](https://github.com/mattthhdp/Maison/wiki/SickRage)
-- [Emby]
+- [Emby](https://github.com/mattthhdp/Maison/wiki/Emby) --Tri et management de mediatheque
 - [Unifi Controller]
 - [HTPCManager]
 - Nginx pour reverse Proxy ?
