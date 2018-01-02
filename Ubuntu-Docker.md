@@ -2,36 +2,35 @@ Installation d'une vm avec Ubuntu 16/Debian8 et moins
 
 Mettre **address ip Static**:
 * `sudo nano /etc/network/interfaces`
-
-  ```auto eth0
+ ```
+auto eth0
     iface eth0 inet static
      address 192.168.1.25
      netmask 255.255.255.0
      network 192.168.1.1
      gateway 192.168.1.1
      dns-nameservers 192.168.1.1
-
+```
 Nouveau Ubuntu/Debian (fichier .yaml surveiller espacement)
 * `sudo nano /etc/netplan/01-netcfg.yaml`
 
-  ```
+```
 network:
-    version: 2
-    renderer: networkd
-    ethernets:
-       ens3:
-         dhcp4: no
-         dhcp6: no
-         addresses: [192.168.1.25/24]
-         gateway4: 192.168.1.1
-         nameservers:
-           addresses: [192.168.1.1]
+  version: 2
+  renderer: networkd
+  ethernets:
+     ens160:
+       dhcp4: no
+       dhcp6: no
+       addresses: [192.168.1.25/24]
+       gateway4: 192.168.1.1
+       nameservers:
+         addresses: [192.168.1.1]
 ```
-```
- sudo netplan --debug generate
+ `sudo netplan --debug generate`
 
- sudo netplan apply
-```
+ `sudo netplan apply`
+
 
 Update du systeme
 
