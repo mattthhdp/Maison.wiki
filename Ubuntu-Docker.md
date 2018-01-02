@@ -3,30 +3,32 @@ Installation d'une vm avec Ubuntu 16/Debian8 et moins
 Mettre **address ip Static**:
 * `sudo nano /etc/network/interfaces`
 
-1. `auto eth0`
-1.   `iface eth0 inet static`
-1.    `address 192.168.1.25`
-1.    `netmask 255.255.255.0`
-1.    `network 192.168.1.1`
-1.    `gateway 192.168.1.1`
-1.    `dns-nameservers 192.168.1.1`
+  ```auto eth0
+    iface eth0 inet static
+     address 192.168.1.25
+     netmask 255.255.255.0
+     network 192.168.1.1
+     gateway 192.168.1.1
+     dns-nameservers 192.168.1.1
 
 Nouveau Ubuntu/Debian (fichier .yaml surveiller espacement)
 
-1. `network:`
-1.   `version: 2`
-1.   `renderer: networkd`
-1.   `ethernets:`
-1.      `ens3:`
-1.        `dhcp4: no`
-1.        `dhcp6: no`
-1.        `addresses: [192.168.1.25/24]`
-1.        `gateway4: 192.168.1.1`
-1.        `nameservers:`
-1.          `addresses: [192.168.1.1]`
-` sudo netplan --debug generate`
- `sudo netplan apply`
-
+  ```network:
+    version: 2
+    renderer: networkd
+    ethernets:
+       ens3:
+         dhcp4: no
+         dhcp6: no
+         addresses: [192.168.1.25/24]
+         gateway4: 192.168.1.1
+         nameservers:
+           addresses: [192.168.1.1]
+```
+```
+ sudo netplan --debug generate
+ sudo netplan apply
+```
 
 Update du systeme
 
@@ -53,6 +55,26 @@ et finalement ont auto-mount le partage
 * `sudo nano /etc/fstab`
 * `//192.168.1.8/TV   /home/jaune/DATA auto   username=server,password=pass,uid=1000,iocharset=utf8  0   0` 
 
-_erreur avec la commande fstab, la commande fonctionne mais le serveur (quand redemarrage il y aura) demandera si activer le mode maintenance, a verifier/regler_
+_erreur avec la commande fstab, la commande fonctionne mais le serveur (quand redemarrage il y aura) demandera si activer le mode maintenance, a verifier/regler
 
 
+Pour editer facilement les containeurs de docker
+
+`mkdir /home/jaune/docker`
+`chown 0777 docker`
+
+ont restart le service
+`systemctl restart smbd`
+
+`sudo nano /etc/samba/smb.conf`
+```
+[Docker Share]
+comment = Docker Files
+path = /home/jaune/docker/
+writable = yes
+guest ok = yes
+guest only = yes
+browseable = yes
+create mask = 0777
+directory mask = 0777
+```
