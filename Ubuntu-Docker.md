@@ -12,6 +12,7 @@ Mettre **address ip Static**:
      dns-nameservers 192.168.1.1
 
 Nouveau Ubuntu/Debian (fichier .yaml surveiller espacement)
+* `sudo nano /etc/netplan/01-netcfg.yaml`
 
   ```network:
     version: 2
