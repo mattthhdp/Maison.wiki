@@ -38,10 +38,6 @@ Update du systeme
 * `sudo apt-get -y dist-upgrade`
 * `sudo reboot`
 
-Installation de docker et docker-compose
-
-* `sudo apt-get install docker && sudo apt-get install docker-compose`
-
 Installation de partage reseau
 * `sudo apt-get install samba` 
 * `sudo apt-get install cifs-utils`
