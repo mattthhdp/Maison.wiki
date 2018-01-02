@@ -5,4 +5,6 @@ Une fois le docker installé, configuration standard du container.
       - /home/jaune/docker/sickrage/download:/downloads <---
       - /home/jaune/docker/sickrage/download:/tv <---
 
+ne pas oublier d'aller donner les info de deluge.
+
 tout simplement!
