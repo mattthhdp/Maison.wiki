@@ -45,3 +45,24 @@ Installation de docker et docker-compose
 Installation de partage reseau
 * `sudo apt-get install samba` 
 * `sudo apt-get install cifs-utils`
+
+Pour éditer facilement les fichiers (Attention full access)
+
+`mkdir /home/jaune/docker`
+`chown 0777 docker`
+
+ont restart le service
+`systemctl restart smbd`
+
+`sudo nano /etc/samba/smb.conf`
+```
+[Docker Share]
+comment = Docker Files
+path = /home/jaune/docker/
+writable = yes
+guest ok = yes
+guest only = yes
+browseable = yes
+create mask = 0777
+directory mask = 0777
+```
