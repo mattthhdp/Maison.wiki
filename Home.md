@@ -9,7 +9,6 @@ ne pas oublier les modifications de chacun.
 
 - [Deluge](https://github.com/mattthhdp/Maison/wiki/Deluge) --Download de torrent
 - [Portainer](https://github.com/mattthhdp/Maison/wiki/Portainer)
-- [Home Assistant]
 - [CouchPotato//Radarr]
 - [SickRage](https://github.com/mattthhdp/Maison/wiki/SickRage)
 - [Emby](https://github.com/mattthhdp/Maison/wiki/Emby) --Tri et management de mediatheque
@@ -23,5 +22,6 @@ docker-compose up -d --build <service_name>
 
 PfSense
 
+- [Home Assistant]
 ***
 
